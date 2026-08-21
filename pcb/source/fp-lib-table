@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "stm32h7_library") (type "KiCad") (uri "${KIPRJMOD}/stm32h7_library.pretty") (options "") (descr ""))
+)
