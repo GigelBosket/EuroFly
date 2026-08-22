@@ -38,6 +38,8 @@ Any transmitter based on the ExpressLRS will work on the drone as they required 
 <img width="967" height="882" alt="pcb_top_render" src="https://github.com/user-attachments/assets/0498dafc-4350-4056-9e40-ea240bbac9a8" />
 <img width="651" height="643" alt="pcb_top_layer" src="https://github.com/user-attachments/assets/4cb4636f-55a4-4feb-aa6e-2023031ad217" />
 
+[printables profile](https://www.printables.com/@GigelBoschet_2185901)
+
 
 Flight Controller BOM from LCSC (in case you build it manually or at another PCBA service except JLCPCB). **Note that the price is higher as many components have MOQ: 5 or even 100. Buying parts for multiple pcbs will decrease the price per pcb by a lot.**
 <img width="333" height="94" alt="image" src="https://github.com/user-attachments/assets/cfbd162c-780f-4734-b038-4d0928aafeff" />
