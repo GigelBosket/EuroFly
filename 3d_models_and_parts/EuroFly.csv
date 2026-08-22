@@ -29,7 +29,7 @@ Body ,m3x20 flat head (MOQ:100),4,0.0224,0.0896,,0.0896,https://www.tme.eu/ro/de
 Body,m2x6 ISO 4762 (MOQ:100),6,0.0474,0.2844,,0.2844,https://www.tme.eu/ro/details/b2x6_bn610/suruburi-cu-piulita/bossard/1420577/
 Body,m3x30,1,,,,,
 ,,,,,,,
-,,,,221.81,16.82,238.63,
+Electronics,,,,221.81,16.82,238.63,
 Electronics,Battery 2400mA 150C,1,66.45,66.45,,66.45,https://iflight-rc.eu/ro-ro/products/dogcom-6s-2400mah-150c-battery?_pos=4&_fid=8bf478be4&_ss=c
 Electronics,ESC 4-1 55A 6S,1,69.47,69.47,16.82,86.29,https://www.drone-fpv-racer.com/en/mamba-f55128k-bl32-4in1-esc-55a-6s-by-diatone-9127.html
 Electronics,Wire awg 14 1 meter,1,2.32,2.32,,2.32,14 AWG silicone cable - 1 metre
@@ -41,6 +41,10 @@ Electronics,Capacitor 680uF 35v low ESR,1,1.41,1.41,,1.41,Panasonic Low ESR 680u
 Electronics,Sequere M10-252Q GPS&compass,1,24.1,24.1,,24.1,SEQURE M10-252Q GPS for FPV Drone
 Electronics,Sequere ELRS 2.4Ghz ,1,23.09,23.09,,23.09,Sequre ELRS 2.4GHz Dual Rx Receiver 
 Electronics,VIFLY Finder mini,1,13.01,13.01,,13.01,VIFLY Finder Mini - Drone-FPV-Racer
+,,,,,,0,
+,,,,,,0,
+External,Charger S100 Neo (AC 100W  6s),1,57.37,57.37,0,57.37,
+External,Radio T8L - ELRS 2.4G,1,41.9,41.9,0,41.9,https://www.drone-fpv-racer.com/radio-t8l-elrs-24g-radiomaster-14800.html
 ,,,,,,,
 ,,,,,,,
-,,,,562.91,65.98,637.3119,
+,,,,562.91,65.98,736.5819,
