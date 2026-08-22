@@ -1,5 +1,5 @@
 # EuroFly
-**EuroFly** is a 5 inch freestyle FPV drone based on Basher 5 carbon frame featuring high durability and high customization from aspect to functionality. The Frame is made by T300 2.5mm carbon while the Arms are made from T700 6mm carbon for high durability. The custom made **Flight Controller** features a high speed dual core **STM32H743**, 4 JST connectors for essential modules and pads on the bottom side exposing many interfaces as I2C, SPI and UART but also GPIO pins for high versality.
+**EuroFly** is a 5 inch freestyle FPV drone based on [Basher 5](https://www.thingiverse.com/thing:7059385/files) carbon frame featuring high durability and high customization from aspect to functionality. The Frame is made by T300 2.5mm carbon while the Arms are made from T700 6mm carbon for high durability. The custom made **Flight Controller** features a high speed dual core **STM32H743**, 4 JST connectors for essential modules and pads on the bottom side exposing many interfaces as I2C, SPI and UART but also GPIO pins for high versality.
 
 While EuroFly drone will use DJI O4 wide air unit for camera and video transmitter it also supports analog video including an OSD for a better experience.
 <img width="1350" height="1080" alt="fpv_drone_1" src="https://github.com/user-attachments/assets/87e6f6b5-3f29-475c-8733-a57ebabc78e6" />
