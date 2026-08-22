@@ -3,6 +3,8 @@
 
 While EuroFly drone will use DJI O4 wide air unit for camera and video transmitter it also supports analog video including an OSD for a better experience.
 <img width="1350" height="1080" alt="fpv_drone_1" src="https://github.com/user-attachments/assets/87e6f6b5-3f29-475c-8733-a57ebabc78e6" />
+<img width="1350" height="1080" alt="fpv_drone_4" src="https://github.com/user-attachments/assets/90ad8eaa-c815-40da-abf5-4a5be43511da" />
+
 
 ### Why I've build it?
 I chose to build this FPV in order to make it very customizable and open source so anyone could build it and even contribute to make it better for the community. When starting to design the drone I was frustrated with the limited information about the frame the required parts to build the drone. So for a better understanding I've modeled it in CAD and also made a short video that shows all the parts of the drone. I had many ideas like having a lidar sensor for altitude and side sensors for object avoidance so I've made the FC versatile to support all my future ideas(or somebody else's ideas)
@@ -34,6 +36,8 @@ Any transmitter based on the ExpressLRS will work on the drone as they required 
   * Debug LEDs for power paths and MCU.
 
 <img width="967" height="882" alt="pcb_top_render" src="https://github.com/user-attachments/assets/0498dafc-4350-4056-9e40-ea240bbac9a8" />
+<img width="651" height="643" alt="pcb_top_layer" src="https://github.com/user-attachments/assets/4cb4636f-55a4-4feb-aa6e-2023031ad217" />
+
 
 Flight Controller BOM from LCSC (in case you build it manually or at another PCBA service except JLCPCB). **Note that the price is higher as many components have MOQ: 5 or even 100. Buying parts for multiple pcbs will decrease the price per pcb by a lot.**
 <img width="333" height="94" alt="image" src="https://github.com/user-attachments/assets/cfbd162c-780f-4734-b038-4d0928aafeff" />
