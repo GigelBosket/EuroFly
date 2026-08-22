@@ -158,7 +158,20 @@ Flight Controller BOM from LCSC (in case you build it manually or at another PCB
 Note that the total price is 10 euros more than shown above as some stores have a **M**inimum **O**rder **Q**uantity for example tme.eu has a MOQ of 100 for the screws thus I pay more than shown. In the BOM table only the required parts are shown as you might already have the parts or you choose to order from another place where the MOQ is lower and you need to know the exact parts that are needed.
 
 This video shows all the components of the drone. Sorry for the bad quality but that's the absolute max framerate that my pc could run the animation at plus I couldn't render the whole animation as my pc couldn't do it.
+
+
 [![Animation Video](https://markdown-videos-api.jorgenkh.no/url?url=https%3A%2F%2Fyoutu.be%2F_-9tHsnddqA)](https://youtu.be/_-9tHsnddqA)
+
+
+I will record a guide on how to assemble the whole drone after I get the parts.
+
+## What parts that aren't in BOM you will need to fly the drone
+
+Firstly you will need a battery charger for 6s batteries which starts from 50-60 euros for a slow one up to 130 euros for a faster one. [Option1](https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html) [Option2](https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html) (more expensive but double the wattage at AC input)
+
+Then you will need FPV googles which ain't cheap. For the DJI O4 air units you only DJI goggles. [DJI Goggles N3](https://www.dji.com/global/goggles-n3) (cheaper and good quality) or [DJI Goggles 3](https://www.dji.com/global/goggles-3)(very expensive but greatest quality and range) Personally I would say go with N3 even that I haven't tested any of them the Goggles 3 are way too expensive for just some extra features.
+
+And of course you need a way to control the drone by using a radio controller. [Option 1](https://www.drone-fpv-racer.com/radio-t8l-elrs-24g-radiomaster-14800.html) (very cheap and probably works decent) [Option2](https://www.drone-fpv-racer.com/radio-tx15-elrs-24g-radiomaster-14337.html) (seems good quality and it has a lot of feature but price is higher)
 
 
     
