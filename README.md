@@ -171,7 +171,7 @@ I will record a guide on how to assemble the whole drone after I get the parts.
 
 ## What parts that aren't in BOM you will need to fly the drone
 
-Firstly you will need a battery charger for 6s batteries which starts from 50-60 euros for a slow one up to 130 euros for a faster one. [Option1]([https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html](https://www.drone-fpv-racer.com/chargeur-s100-neo-ac-100w-dc-200w-skyrc-12407.html)) [Option2](https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html) (more expensive but double the wattage at AC input)
+Firstly you will need a battery charger for 6s batteries which starts from 50-60 euros for a slow one up to 130 euros for a faster one. [Option1]([https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html) [Option2](https://www.drone-fpv-racer.com/hota-t8-ultra-chargeur-gan-ac-dc-650w-1-8s-fpv-14975.html) (more expensive but double the wattage at AC input)
 
 Then you will need FPV googles which ain't cheap. For the DJI O4 air units you only DJI goggles. [DJI Goggles N3](https://www.dji.com/global/goggles-n3) (cheaper and good quality) or [DJI Goggles 3](https://www.dji.com/global/goggles-3)(very expensive but greatest quality and range) Personally I would say go with N3 even that I haven't tested any of them the Goggles 3 are way too expensive for just some extra features.
 
